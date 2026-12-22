@@ -21,6 +21,7 @@
 | 2 | 「Getting there」左 | 病院の正面(ガラス扉、犬のマークの白い看板) | 640×480(2016年3月撮影) | 旧公式サイト アクセスページ http://yamec.net/access.html(削除済み。2026-10-15 に取得) | http://yamec.net/img/P1030968.JPG(現在 404) |
 | 3 | 「Getting there」右 | 建物裏の駐車場(カラーコーンあり)。人物なし | 640×480 | 公式サイト アクセス https://yamec.net/access/ | https://yamec.net/wp-content/uploads/2026/10/IMG_3778.jpeg |
 | 4 | 地図の下 | 待合室(受付カウンター、フードの棚)。人物なし | 1600×1200 → 1200×900 に縮小(EXIF撮影日 2013年7月) | 公式サイト トップ https://yamec.net/ | https://yamec.net/wp-content/uploads/2026/09/wainting-room.jpg |
+| 5 | 最初のロゴ画面(アニメーション) | 病院の公式ロゴ(桜・犬・猫・肉球)。絵柄は変えず、桜と文字に分けて動かしている | 700×180 | 公式サイト ヘッダー https://yamec.net/(2026-12-22 に画面から取得) | — |
 
 ## 申し送り
 
